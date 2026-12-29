@@ -1,0 +1,18 @@
+{
+  "name": "the-veil-camelot",
+  "version": "0.4.0",
+  "type": "module",
+  "private": true,
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "build": "esbuild src/main.jsx --bundle --minify --jsx=automatic --legal-comments=eof --outfile=public/client.js"
+  },
+  "devDependencies": {
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "lucide-react": "1.31.0",
+    "esbuild": "0.28.0"
+  }
+}
